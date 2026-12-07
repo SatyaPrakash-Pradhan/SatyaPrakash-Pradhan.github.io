@@ -1,5 +1,5 @@
 # All publications, newest first.
-# type:     Journal | Under review | Conference | Patent
+# type:     Journal | Under review | Conference | Patent   (Under review is listed only under its own tab)
 # pre/post: authors before and after "S.P. Pradhan" (shown in bold)
 # url:      journal page (leave empty if none)
 # selected: true  -> also listed under "Selected publications" on Home
@@ -43,36 +43,12 @@
   url: ""
   topic: cardio
 
-- year: 2026
-  type: Conference
-  title: "Cardiac Imaging"
-  pre: ""
-  post: ", A. Dehghani, G. Pedrizzetti, A. Kheradvar"
-  venue: "Radiology Open House, UCI Health, Irvine, CA"
-  url: ""
-
 - year: 2025
   type: Conference
   title: "Novel Echocardiographic Strain Analysis Enables Mapping of Myocardial Fiber Contraction Patterns: A Case Study in Pulmonary Hypertension"
   pre: ""
   post: ", M.S. Hashemi, A. Yavari, S. Singh, Y.P. Matusov, G. Pedrizzetti, A. Kheradvar"
-  venue: "AHA Scientific Sessions, New Orleans, LA"
-  url: ""
-
-- year: 2025
-  type: Conference
-  title: "Myocardial Finite Strain Analysis Using 3D Echocardiographic Data"
-  pre: ""
-  post: ", M.S. Hashemi, A. Yavari, G. Pedrizzetti, A. Kheradvar"
-  venue: "Society of Engineering Science Annual Technical Meeting, Georgia Tech, Atlanta, GA"
-  url: ""
-
-- year: 2025
-  type: Conference
-  title: "Functional Mapping of Myocardial Fiber Contraction with 4D Echocardiographic Strain Analysis"
-  pre: ""
-  post: ", M.S. Hashemi, A. Yavari, G. Pedrizzetti, A. Kheradvar"
-  venue: "10th International Biofluid Mechanics and Mechanobiology Symposium, Irvine, CA"
+  venue: "<i>Circulation</i> · AHA Scientific Sessions, New Orleans, LA"
   url: ""
 
 - year: 2025
@@ -80,7 +56,7 @@
   title: "A Novel Assessment Method of Multidirectional 3D Myocardial Finite Strain Pattern from 4D Echocardiographic Data"
   pre: ""
   post: ", M.S. Hashemi, A. Yavari, G. Pedrizzetti, A. Kheradvar"
-  venue: "ACC Annual Scientific Session, Chicago, IL"
+  venue: "<i>Journal of the American College of Cardiology</i> · ACC Annual Scientific Session, Chicago, IL"
   url: ""
 
 - year: 2024
@@ -110,14 +86,6 @@
   url: "https://doi.org/10.1098/rsta.2022.0373"
   topic: accretion
 
-- year: 2023
-  type: Conference
-  title: "Accretion–Ablation Mechanics"
-  pre: ""
-  post: ", A. Yavari"
-  venue: "Society of Engineering Science Annual Technical Meeting, University of Minnesota"
-  url: ""
-
 - year: 2022
   type: Journal
   title: "Accretion Mechanics of Nonlinear Elastic Circular Cylindrical Bars under Finite Torsion"
@@ -136,14 +104,6 @@
   url: "https://doi.org/10.1177/1081286521999704"
   topic: multiphysics
 
-- year: 2021
-  type: Conference
-  title: "Buckling of Chiral Rods Due to Coupled Axial and Rotational Growth"
-  pre: ""
-  post: ", P. Saxena"
-  venue: "British Applied Mathematics Colloquium, Glasgow, UK"
-  url: ""
-
 - year: 2019
   type: Journal
   title: "Magnetoelastic Deformation of a Circular Membrane: Wrinkling and Limit Point Instabilities"
@@ -152,11 +112,3 @@
   venue: "<i>International Journal of Non-Linear Mechanics</i> 116, 250–261"
   url: "https://doi.org/10.1016/j.ijnonlinmec.2019.07.006"
   topic: multiphysics
-
-- year: 2019
-  type: Conference
-  title: "Analysis of Instabilities in the Deformation of Magnetoelastic Membranes"
-  pre: "P. Saxena, N.H. Reddy, "
-  post: ""
-  venue: "Indian Conference on Applied Mechanics, IISc Bangalore"
-  url: ""

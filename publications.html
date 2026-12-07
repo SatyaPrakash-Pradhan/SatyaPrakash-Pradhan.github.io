@@ -12,9 +12,9 @@ permalink: /publications/
   <div class="filters" role="group" aria-label="Filter by type">
     <button class="chip" type="button" data-filter="type" data-value="all" aria-pressed="true">All</button>
     <button class="chip" type="button" data-filter="type" data-value="journal" aria-pressed="false">Journal</button>
-    <button class="chip" type="button" data-filter="type" data-value="under-review" aria-pressed="false">Under review</button>
     <button class="chip" type="button" data-filter="type" data-value="conference" aria-pressed="false">Conference</button>
     <button class="chip" type="button" data-filter="type" data-value="patent" aria-pressed="false">Patent</button>
+    <button class="chip" type="button" data-filter="type" data-value="under-review" aria-pressed="false">Under review</button>
   </div>
 
   {%- assign years = site.data.publications | group_by: "year" -%}
@@ -23,7 +23,7 @@ permalink: /publications/
     <h2 class="year-head">{{ y.name }}</h2>
     <div class="ruled">
       {%- for p in y.items %}
-      <div class="row" data-item data-type="{{ p.type | slugify }}">
+      <div class="row" data-item data-type="{{ p.type | slugify }}"{% if p.type == "Under review" %} data-exclude-all="type"{% endif %}>
         <div class="row-body">{% include pub.html p=p %}</div>
         <span class="row-kind">{{ p.type }}</span>
       </div>

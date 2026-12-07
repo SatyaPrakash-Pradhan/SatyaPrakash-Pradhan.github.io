@@ -45,7 +45,7 @@
       items.forEach(function (it) {
         var ok = Object.keys(state).every(function (k) {
           var v = state[k];
-          if (v === 'all') return true;
+          if (v === 'all') return it.dataset.excludeAll !== k;
           var own = it.dataset[k];
           return own === undefined || own === '' ? false : own === v;
         });
