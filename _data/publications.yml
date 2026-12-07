@@ -1,0 +1,162 @@
+# All publications, newest first.
+# type:     Journal | Under review | Conference | Patent
+# pre/post: authors before and after "S.P. Pradhan" (shown in bold)
+# url:      journal page (leave empty if none)
+# selected: true  -> also listed under "Selected publications" on Home
+# topic:    cardio | accretion | multiphysics -> listed on that research page
+
+- year: 2026
+  type: Journal
+  title: "On the Impossibility of Additive Strain Measures in Continuum Mechanics"
+  pre: ""
+  post: ", G. Pedrizzetti, A. Yavari, A. Kheradvar"
+  venue: "<i>Physical Review Research</i> (accepted)"
+  url: ""
+  selected: true
+  topic: cardio
+
+- year: 2026
+  type: Journal
+  title: "Physics-Informed Reconstruction of Transmural Myocardial Deformation from 3D Echocardiography: Validation Against Cardiac MRI"
+  pre: ""
+  post: ", A. Yavari, I.D. Lindley, N. Binesh, Y.P. Matusov, K. Ghafourian, G. Pedrizzetti, A. Kheradvar"
+  venue: "<i>Annals of Biomedical Engineering</i>"
+  url: "https://doi.org/10.1007/s10439-026-04335-y"
+  selected: true
+  topic: cardio
+
+- year: 2026
+  type: Under review
+  title: "Myocardial Deformation and Ventricular Hemodynamics Across the Spectrum of Mitral Regurgitation"
+  pre: ""
+  post: ", G. Pedrizzetti, K. Alsabaawi, S. Singh, J.K. Kim, A. Kheradvar"
+  venue: "Submitted to <i>European Heart Journal – Cardiovascular Imaging</i>"
+  url: ""
+  topic: cardio
+
+- year: 2026
+  type: Under review
+  title: "Transmural Reconstruction of Myocardial Deformation from 4D Echocardiography"
+  pre: ""
+  post: ", M.S. Hashemi, A. Yavari, S. Singh, Y.P. Matusov, G. Pedrizzetti, A. Kheradvar"
+  venue: "Submitted to <i>Biomechanics and Modeling in Mechanobiology</i>"
+  url: ""
+  topic: cardio
+
+- year: 2026
+  type: Conference
+  title: "Cardiac Imaging"
+  pre: ""
+  post: ", A. Dehghani, G. Pedrizzetti, A. Kheradvar"
+  venue: "Radiology Open House, UCI Health, Irvine, CA"
+  url: ""
+
+- year: 2025
+  type: Conference
+  title: "Novel Echocardiographic Strain Analysis Enables Mapping of Myocardial Fiber Contraction Patterns: A Case Study in Pulmonary Hypertension"
+  pre: ""
+  post: ", M.S. Hashemi, A. Yavari, S. Singh, Y.P. Matusov, G. Pedrizzetti, A. Kheradvar"
+  venue: "AHA Scientific Sessions, New Orleans, LA"
+  url: ""
+
+- year: 2025
+  type: Conference
+  title: "Myocardial Finite Strain Analysis Using 3D Echocardiographic Data"
+  pre: ""
+  post: ", M.S. Hashemi, A. Yavari, G. Pedrizzetti, A. Kheradvar"
+  venue: "Society of Engineering Science Annual Technical Meeting, Georgia Tech, Atlanta, GA"
+  url: ""
+
+- year: 2025
+  type: Conference
+  title: "Functional Mapping of Myocardial Fiber Contraction with 4D Echocardiographic Strain Analysis"
+  pre: ""
+  post: ", M.S. Hashemi, A. Yavari, G. Pedrizzetti, A. Kheradvar"
+  venue: "10th International Biofluid Mechanics and Mechanobiology Symposium, Irvine, CA"
+  url: ""
+
+- year: 2025
+  type: Conference
+  title: "A Novel Assessment Method of Multidirectional 3D Myocardial Finite Strain Pattern from 4D Echocardiographic Data"
+  pre: ""
+  post: ", M.S. Hashemi, A. Yavari, G. Pedrizzetti, A. Kheradvar"
+  venue: "ACC Annual Scientific Session, Chicago, IL"
+  url: ""
+
+- year: 2024
+  type: Journal
+  title: "Nonlinear Mechanics of Phase-Change-Induced Accretion"
+  pre: ""
+  post: ", A. Yavari"
+  venue: "<i>Journal of the Mechanics and Physics of Solids</i> 193, 105888"
+  url: "https://doi.org/10.1016/j.jmps.2024.105888"
+  selected: true
+  topic: accretion
+
+- year: 2024
+  type: Patent
+  title: "Three-Dimensional Cardiac Strain Analysis"
+  pre: ""
+  post: ", M.S. Hashemi, A. Yavari, A. Kheradvar"
+  venue: "Patent pending, filed September 27, 2024"
+  url: ""
+
+- year: 2023
+  type: Journal
+  title: "Accretion–Ablation Mechanics"
+  pre: ""
+  post: ", A. Yavari"
+  venue: "<i>Philosophical Transactions of the Royal Society A</i> 381(2263), 20220373"
+  url: "https://doi.org/10.1098/rsta.2022.0373"
+  topic: accretion
+
+- year: 2023
+  type: Conference
+  title: "Accretion–Ablation Mechanics"
+  pre: ""
+  post: ", A. Yavari"
+  venue: "Society of Engineering Science Annual Technical Meeting, University of Minnesota"
+  url: ""
+
+- year: 2022
+  type: Journal
+  title: "Accretion Mechanics of Nonlinear Elastic Circular Cylindrical Bars under Finite Torsion"
+  pre: "A. Yavari, "
+  post: ""
+  venue: "<i>Journal of Elasticity</i> 152(1–2), 29–60"
+  url: "https://doi.org/10.1007/s10659-022-09957-6"
+  topic: accretion
+
+- year: 2021
+  type: Journal
+  title: "Buckling of Chiral Rods Due to Coupled Axial and Rotational Growth"
+  pre: ""
+  post: ", P. Saxena"
+  venue: "<i>Mathematics and Mechanics of Solids</i> 26(11), 1675–1700"
+  url: "https://doi.org/10.1177/1081286521999704"
+  topic: multiphysics
+
+- year: 2021
+  type: Conference
+  title: "Buckling of Chiral Rods Due to Coupled Axial and Rotational Growth"
+  pre: ""
+  post: ", P. Saxena"
+  venue: "British Applied Mathematics Colloquium, Glasgow, UK"
+  url: ""
+
+- year: 2019
+  type: Journal
+  title: "Magnetoelastic Deformation of a Circular Membrane: Wrinkling and Limit Point Instabilities"
+  pre: "P. Saxena, N.H. Reddy, "
+  post: ""
+  venue: "<i>International Journal of Non-Linear Mechanics</i> 116, 250–261"
+  url: "https://doi.org/10.1016/j.ijnonlinmec.2019.07.006"
+  topic: multiphysics
+
+- year: 2019
+  type: Conference
+  title: "Analysis of Instabilities in the Deformation of Magnetoelastic Membranes"
+  pre: "P. Saxena, N.H. Reddy, "
+  post: ""
+  venue: "Indian Conference on Applied Mechanics, IISc Bangalore"
+  url: ""

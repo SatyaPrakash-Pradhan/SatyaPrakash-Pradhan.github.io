@@ -1,31 +1,58 @@
----
-layout: compress
----
-
-{% include base_path %}
-
 <!doctype html>
-<html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
-  <head>
-    {% include head.html %}
-    {% include head/custom.html %}
-  </head>
-
-  <body>
-
-    {% include browser-upgrade.html %}
-    {% include masthead.html %}
-
-    {{ content }}
-
-    <div class="page__footer">
-      <footer>
-        {% include footer/custom.html %}
-        {% include footer.html %}
-      </footer>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | strip_newlines | escape }}">
+  <link rel="icon" href="{{ '/images/profile.png' | relative_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="bar" aria-label="Main">
+      <div class="brand-group">
+        <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-menu">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <a class="brand" href="{{ '/' | relative_url }}">Satya Prakash Pradhan</a>
+      </div>
+      {% if page.section_tabs %}
+      <div class="tabs tabs-desk">
+        <a class="tab" href="#research">Research</a>
+        <a class="tab" href="#publications">Publications</a>
+        <a class="tab" href="#education">Education</a>
+        <a class="tab" href="#contact">Contact</a>
+      </div>
+      {% endif %}
+    </nav>
+    {% if page.section_tabs %}
+    <div class="tabs tabs-mob">
+      <a class="tab" href="#research">Research</a>
+      <a class="tab" href="#publications">Publications</a>
+      <a class="tab" href="#education">Education</a>
+      <a class="tab" href="#contact">Contact</a>
     </div>
+    {% endif %}
+    <div class="menu" id="site-menu" hidden>
+      <a class="mlink" href="{{ '/' | relative_url }}"{% if page.current == 'home' %} aria-current="page"{% endif %}>Home</a>
+      <a class="mlink" href="{{ '/gallery/' | relative_url }}"{% if page.current == 'gallery' %} aria-current="page"{% endif %}>Gallery</a>
+      <a class="mlink" href="{{ '/blog/' | relative_url }}"{% if page.current == 'blog' %} aria-current="page"{% endif %}>Blog</a>
+    </div>
+  </header>
 
-    {% include scripts.html %}
+  <main id="top" class="{{ page.main_class | default: 'container' }}">
+    {{ content }}
+  </main>
 
-  </body>
+  <footer class="container site-footer">
+    <span>© {{ site.time | date: '%Y' }} Satya Prakash Pradhan</span>
+    <span class="footer-links"><a href="{{ '/gallery/' | relative_url }}">Gallery</a><a href="{{ '/blog/' | relative_url }}">Blog</a></span>
+  </footer>
+
+  <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</body>
 </html>

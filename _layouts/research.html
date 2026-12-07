@@ -1,0 +1,36 @@
+---
+layout: default
+---
+<div class="stack" style="gap: 28px">
+  <a class="back" href="{{ '/' | relative_url }}">← Back to home</a>
+  <nav class="topic-tabs" aria-label="Research topics">
+    <a class="ttab" href="{{ '/research/cardiovascular-imaging/' | relative_url }}"{% if page.topic == 'cardio' %} aria-current="page"{% endif %}>Cardiovascular imaging and mechanics</a>
+    <a class="ttab" href="{{ '/research/accretion-ablation/' | relative_url }}"{% if page.topic == 'accretion' %} aria-current="page"{% endif %}>Accretion–ablation mechanics</a>
+    <a class="ttab" href="{{ '/research/multiphysics-instabilities/' | relative_url }}"{% if page.topic == 'multiphysics' %} aria-current="page"{% endif %}>Multiphysics instabilities in shells and membranes</a>
+  </nav>
+
+  <div class="stack" style="gap: 14px; max-width: 760px">
+    <p class="eyebrow">Research</p>
+    <h1 class="page-title">{{ page.title }}</h1>
+    {{ content }}
+  </div>
+
+  {%- if page.figure %}
+  <figure class="figure">
+    <img src="{{ page.figure | relative_url }}" alt="{{ page.figure_caption | escape }}">
+    {%- if page.figure_caption %}<figcaption>{{ page.figure_caption }}</figcaption>{% endif %}
+  </figure>
+  {%- endif %}
+
+  <div class="stack" style="gap: 14px">
+    <h2 class="section-title" style="font-size: 26px; margin-top: 12px">Related publications</h2>
+    <div class="ruled">
+      {%- for p in site.data.publications %}
+      {%- if p.topic == page.topic %}
+      <div class="small-row">{% include pub.html p=p %}</div>
+      {%- endif %}
+      {%- endfor %}
+    </div>
+    <a class="back" href="{{ '/publications/' | relative_url }}">All publications →</a>
+  </div>
+</div>

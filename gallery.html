@@ -1,0 +1,54 @@
+---
+layout: default
+title: Gallery
+current: gallery
+permalink: /gallery/
+---
+{%- assign count = 0 -%}
+{%- for g in site.data.gallery -%}{%- if g.image and g.image != "" -%}{%- assign count = count | plus: 1 -%}{%- endif -%}{%- endfor -%}
+<div class="stack" style="gap: 28px" data-filter-scope>
+  <div class="stack" style="gap: 10px">
+    <h1 class="page-title">Gallery</h1>
+    <p class="intro-sub">Life outside the lab: places and people.</p>
+  </div>
+
+  {%- if count > 0 %}
+  <div class="filters" role="group" aria-label="Show">
+    <button class="chip" type="button" data-filter="kind" data-value="all" data-resets="place" aria-pressed="true">All</button>
+    <button class="chip" type="button" data-filter="kind" data-value="places" data-resets="place" aria-pressed="false">Places</button>
+    <button class="chip" type="button" data-filter="kind" data-value="people" data-resets="place" aria-pressed="false">People</button>
+  </div>
+  <div class="subtabs" role="group" aria-label="Place" data-show-when="kind=places" data-hidden>
+    <button class="subtab" type="button" data-filter="place" data-value="all" aria-pressed="true">All places</button>
+    {%- assign places = "Utah,Oregon,California,Mexico,Washington,Khumbu" | split: "," -%}
+    {%- for pl in places %}
+    <button class="subtab" type="button" data-filter="place" data-value="{{ pl | slugify }}" aria-pressed="false">{{ pl }}</button>
+    {%- endfor %}
+  </div>
+  <div class="grid">
+    {%- for g in site.data.gallery %}
+    {%- if g.image and g.image != "" %}
+    <button class="tile" type="button" data-item data-kind="{{ g.kind | slugify }}" data-place="{{ g.place | slugify }}" data-full="{{ g.image | relative_url }}" data-caption="{{ g.caption | escape }}">
+      <img src="{{ g.image | relative_url }}" alt="{{ g.caption | escape }}" loading="lazy">
+      <span class="tile-text">
+        <span class="tile-caption">{{ g.caption }}</span>
+        <span class="tile-sub">{{ g.sub }}</span>
+      </span>
+    </button>
+    {%- endif %}
+    {%- endfor %}
+  </div>
+  {%- else %}
+  <p class="empty">Photos coming soon.</p>
+  {%- endif %}
+</div>
+
+<div class="lightbox" hidden>
+  <div class="lightbox-inner">
+    <button class="lightbox-close" type="button" aria-label="Close">
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <img src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+</div>
