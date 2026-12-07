@@ -1,5 +1,5 @@
 # All publications, newest first.
-# type:     Journal | Under review | Conference | Patent   (Under review is listed only under its own tab)
+# type:     Journal | Under review | Conference   (Under review is listed only under its own tab)
 # pre/post: authors before and after "S.P. Pradhan" (shown in bold)
 # url:      journal page (leave empty if none)
 # selected: true  -> also listed under "Selected publications" on Home
@@ -68,14 +68,6 @@
   url: "https://doi.org/10.1016/j.jmps.2024.105888"
   selected: true
   topic: accretion
-
-- year: 2024
-  type: Patent
-  title: "Three-Dimensional Cardiac Strain Analysis"
-  pre: ""
-  post: ", M.S. Hashemi, A. Yavari, A. Kheradvar"
-  venue: "Patent pending, filed September 27, 2024"
-  url: ""
 
 - year: 2023
   type: Journal
