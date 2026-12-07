@@ -1,0 +1,8 @@
+{%- assign p = include.p -%}
+{%- if p.url and p.url != "" -%}
+<a class="pub-title" href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }} <span class="ext" aria-hidden="true">↗</span></a>
+{%- else -%}
+<span class="pub-title">{{ p.title }}</span>
+{%- endif %}
+<span class="pub-authors">{{ p.pre }}<b>S.P. Pradhan</b>{{ p.post }}</span>
+<span class="pub-venue">{{ p.venue }}</span>

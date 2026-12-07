@@ -1,0 +1,120 @@
+---
+layout: default
+current: home
+section_tabs: true
+---
+<section class="hero">
+  <div class="hero-side">
+    <img class="portrait" src="{{ '/images/githubWebsite2.jpg' | relative_url }}" alt="Portrait of Satya Prakash Pradhan" width="220" height="240">
+    <div class="profile-links">
+      <a href="https://scholar.google.com/citations?user=7AFYD3wAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://www.researchgate.net/profile/Satya-Pradhan">ResearchGate</a>
+    </div>
+    <div class="stack" style="gap: 10px; margin-top: 6px">
+      <span class="label">Interests</span>
+      <ul class="chips">
+        <li>Solid Mechanics</li>
+        <li>Nonlinear Elasticity</li>
+        <li>Multiphysics Coupling</li>
+        <li>Differential Geometry</li>
+        <li>Numerical Methods</li>
+        <li>Neural Networks</li>
+        <li>Medical Imaging</li>
+      </ul>
+    </div>
+  </div>
+  <div class="hero-main">
+    <p class="eyebrow">Postdoctoral Scholar · UC Irvine</p>
+    <h1 class="hero-title">Hi, I'm Satya Prakash!</h1>
+    <p class="lead">I am a postdoctoral scholar in the Department of Biomedical Engineering at UC Irvine, working with Prof. Arash Kheradvar and Prof. Gianni Pedrizzetti. My research is in cardiovascular imaging and mechanics: I bring nonlinear elasticity, differential geometry and numerical methods to 3D echocardiography, to measure how the heart deforms and how blood moves through it.</p>
+    <p class="lead">I received my Ph.D. in Engineering Science and Mechanics from Georgia Tech under Prof. Arash Yavari, working on accretion–ablation mechanics. Before that I studied mechanical engineering at IIT Hyderabad. I was born and raised in Bhubaneswar, India.</p>
+  </div>
+</section>
+
+<section id="research" class="section" style="gap: 28px">
+  <h2 class="section-title">Research</h2>
+  <div class="topics">
+    <div class="topic">
+      <h3><a href="{{ '/research/cardiovascular-imaging/' | relative_url }}">Cardiovascular imaging and mechanics <span>→</span></a></h3>
+      <p>Physics-informed 3D strain, hemodynamic forces and intracardiac flow from 3D and 4D echocardiography, across patient cohorts.</p>
+    </div>
+    <div class="topic">
+      <h3><a href="{{ '/research/accretion-ablation/' | relative_url }}">Accretion–ablation mechanics <span>→</span></a></h3>
+      <p>How thermal stresses evolve in nonlinear elastic solids that grow or ablate through phase change at their boundary.</p>
+    </div>
+    <div class="topic">
+      <h3><a href="{{ '/research/multiphysics-instabilities/' | relative_url }}">Multiphysics instabilities in shells and membranes <span>→</span></a></h3>
+      <p>Electroelastic and magnetoelastic instabilities of slender structures under large deformation.</p>
+    </div>
+  </div>
+</section>
+
+<section id="publications" class="section">
+  <div class="section-head">
+    <h2 class="section-title">Selected publications</h2>
+    <a href="{{ '/publications/' | relative_url }}">Full list →</a>
+  </div>
+  <div class="ruled">
+    {%- for p in site.data.publications -%}
+    {%- if p.selected %}
+    <div class="row">
+      <span class="row-year">{{ p.year }}</span>
+      <div class="row-body">{% include pub.html p=p %}</div>
+    </div>
+    {%- endif -%}
+    {%- endfor %}
+  </div>
+</section>
+
+<section id="education" class="section">
+  <h2 class="section-title">Education</h2>
+  <div class="ruled">
+    <div class="row">
+      <span class="row-year wide">2021–2024</span>
+      <div class="row-body">
+        <span class="edu-inst">Georgia Institute of Technology <span>· Atlanta, GA, USA</span></span>
+        <span class="edu-degree">Ph.D. in Engineering Science and Mechanics</span>
+        <span class="edu-line">Minor in Mathematics</span>
+        <span class="edu-line">Advisor: Prof. Arash Yavari</span>
+        <span class="edu-line">Thesis: <i>Nonlinear mechanics of phase-change-induced accretion–ablation</i></span>
+      </div>
+    </div>
+    <div class="row">
+      <span class="row-year wide">2020–2021</span>
+      <div class="row-body">
+        <span class="edu-inst">Indian Institute of Technology Hyderabad <span>· Telangana, India</span></span>
+        <span class="edu-degree">M.Tech. in Mechanical Engineering</span>
+        <span class="edu-line">Dual degree</span>
+        <span class="edu-line">Advisors: Dr. Viswanath Chinthapenta, Dr. Prashant Saxena</span>
+        <span class="edu-line">Thesis: <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=7AFYD3wAAAAJ&amp;citation_for_view=7AFYD3wAAAAJ:2osOgNQ5qMEC"><i>Electro-elastic deformations in thin shells</i></a></span>
+      </div>
+    </div>
+    <div class="row">
+      <span class="row-year wide">2016–2020</span>
+      <div class="row-body">
+        <span class="edu-inst">Indian Institute of Technology Hyderabad <span>· Telangana, India</span></span>
+        <span class="edu-degree">B.Tech. in Mechanical Engineering</span>
+        <span class="edu-line">Minor in Mathematics</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2 class="section-title">Contact</h2>
+  <div class="contact">
+    <div>
+      <span class="label">Email</span>
+      <a href="mailto:satyaprp@uci.edu">satyaprp@uci.edu</a>
+    </div>
+    <div>
+      <span class="label">Office</span>
+      <address>2141 Engineering Hall<br>University of California, Irvine<br>Irvine, CA 92697-2700</address>
+    </div>
+    <div>
+      <span class="label">Elsewhere</span>
+      <a href="https://www.linkedin.com/in/satya-prakash-pradhan-172b97223">LinkedIn</a>
+      <a href="https://twitter.com/SatyaPr93137324">Twitter / X</a>
+    </div>
+  </div>
+</section>

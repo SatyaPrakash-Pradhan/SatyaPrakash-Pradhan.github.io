@@ -1,0 +1,15 @@
+---
+layout: default
+current: blog
+main_class: narrow
+---
+<article class="stack" style="gap: 28px">
+  <a class="back" href="{{ '/blog/' | relative_url }}">← All posts</a>
+  <header class="stack" style="gap: 12px">
+    <span class="post-meta">{{ page.date | date: "%B %-d, %Y" }}{% if page.tag %} · {{ page.tag }}{% endif %}</span>
+    <h1 class="page-title">{{ page.title }}</h1>
+  </header>
+  <div class="post-body">
+    {{ content }}
+  </div>
+</article>

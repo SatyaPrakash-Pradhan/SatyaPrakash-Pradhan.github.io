@@ -1,0 +1,32 @@
+# Gallery photos.
+# 1. Put the photo in the folder images/gallery/ (JPG, about 1600 px wide is plenty).
+# 2. Add an entry below. Entries without an image are not shown on the site.
+#
+# kind:  Places | People
+# place: Utah | Oregon | California | Mexico | Washington | Khumbu   (only for Places)
+# sub:   the small grey line under the caption
+
+- caption: "Everest Base Camp, 2025"
+  kind: Places
+  place: Khumbu
+  sub: "Khumbu, Nepal"
+  image: ""
+
+- caption: "Mt San Jacinto, 2026"
+  kind: Places
+  place: California
+  sub: "California, USA"
+  image: ""
+
+- caption: "Mt San Gorgonio, 2026"
+  kind: Places
+  place: California
+  sub: "California, USA"
+  image: ""
+
+# Example of a finished entry:
+# - caption: "Crater Lake, 2025"
+#   kind: Places
+#   place: Oregon
+#   sub: "Oregon, USA"
+#   image: "/images/gallery/crater-lake.jpg"

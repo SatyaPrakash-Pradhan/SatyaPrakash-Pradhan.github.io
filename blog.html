@@ -1,0 +1,27 @@
+---
+layout: default
+title: Blog
+current: blog
+permalink: /blog/
+main_class: narrow
+---
+<div class="stack" style="gap: 28px">
+  <div class="stack" style="gap: 10px">
+    <h1 class="page-title">Blog</h1>
+    <p class="intro-sub">Personal essays, opinions and occasional pieces.</p>
+  </div>
+  {%- if site.posts.size > 0 %}
+  <div class="ruled">
+    {%- for post in site.posts %}
+    <a class="post-item" href="{{ post.url | relative_url }}">
+      <span class="post-meta">{{ post.date | date: "%B %-d, %Y" }}{% if post.tag %} · {{ post.tag }}{% endif %}</span>
+      <span class="post-item-title">{{ post.title }}</span>
+      <span class="post-excerpt">{{ post.excerpt | strip_html | truncatewords: 40 }}</span>
+      <span class="read">Read →</span>
+    </a>
+    {%- endfor %}
+  </div>
+  {%- else %}
+  <p class="empty">First posts coming soon.</p>
+  {%- endif %}
+</div>
