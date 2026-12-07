@@ -63,19 +63,17 @@ section { scroll-margin-top: 88px; }
 .section-head a { font-size: 15px; font-weight: 500; }
 
 /* Hero */
-.hero { display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start; }
-.hero-side { flex: 0 0 220px; display: flex; flex-direction: column; gap: 18px; }
-.portrait { width: 220px; height: 240px; object-fit: cover; object-position: center top; border-radius: 4px; background: var(--placeholder); }
+.hero { display: flex; flex-wrap: wrap; gap: 44px; align-items: flex-start; }
+.hero-side { flex: 0 0 180px; display: flex; flex-direction: column; gap: 18px; }
+.portrait { width: 180px; height: 196px; object-fit: cover; object-position: center top; border-radius: 4px; background: var(--placeholder); }
 .profile-links { display: flex; flex-direction: column; gap: 9px; font-size: 15px; }
-.chips { display: flex; flex-wrap: wrap; gap: 6px; font-size: 13px; color: var(--body); margin: 0; padding: 0; list-style: none; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; font-size: 14px; color: var(--body); margin: 0; padding: 0; list-style: none; }
 .chips li { padding: 5px 10px; border: 1px solid var(--line); border-radius: 999px; }
 .hero-main { flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
-.hero-title { font-family: var(--serif); font-weight: 600; font-size: 46px; line-height: 1.1; }
+.hero-main .lead { font-size: 16px; max-width: 700px; }
+.hero-title { font-family: var(--serif); font-weight: 600; font-size: 38px; line-height: 1.1; }
 
-.interests { display: flex; flex-direction: column; gap: 6px; padding-top: 18px; border-top: 1px solid var(--line); }
-.interest-list { display: flex; flex-wrap: wrap; gap: 4px 0; margin: 0; padding: 0; list-style: none; font-size: 15px; line-height: 1.6; color: var(--muted); }
-.interest-list li { white-space: nowrap; }
-.interest-list li:not(:last-child)::after { content: "·"; padding: 0 9px; color: #b9b4b0; }
+.interests { display: flex; flex-direction: column; gap: 10px; margin-top: 4px; }
 
 /* Research cards */
 .topics { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 36px; }
@@ -177,7 +175,7 @@ a.pub-title:hover { color: var(--accent); }
   .container, .narrow { padding: 40px 20px 40px; }
   .hero { gap: 28px; }
   .hero-side { flex-basis: 100%; }
-  .hero-title { font-size: 34px; }
+  .hero-title { font-size: 32px; }
   .page-title { font-size: 36px; }
   .section { margin-top: 64px; }
   .section-title { font-size: 26px; }
