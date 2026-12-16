@@ -7,11 +7,11 @@
 
 - year: 2026
   type: Journal
-  title: "On the Impossibility of Additive Strain Measures in Continuum Mechanics"
+  title: "Impossibility of Additive Strain Measures in Continuum Mechanics"
   pre: ""
   post: ", G. Pedrizzetti, A. Yavari, A. Kheradvar"
-  venue: "<i>Physical Review Research</i> (accepted)"
-  url: ""
+  venue: "<i>Physical Review Research</i> 8(4), L042029"
+  url: "https://doi.org/10.1103/8r86-pqy3"
   selected: true
   topic: cardio
 
