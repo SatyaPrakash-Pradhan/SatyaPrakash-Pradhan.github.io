@@ -68,6 +68,7 @@ section { scroll-margin-top: 88px; }
 .portrait { width: 180px; height: 196px; object-fit: cover; object-position: center top; border-radius: 4px; background: var(--placeholder); }
 .profile-links { display: flex; flex-direction: column; gap: 0; font-size: 15px; }
 .icon-link { display: inline-flex; align-items: center; gap: 6px; line-height: 1.5; }
+.profile-links .icon-link { line-height: 2; }
 .icon { width: .95em; height: .95em; flex: 0 0 .95em; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; font-size: 14px; color: var(--body); margin: 0; padding: 0; list-style: none; }
 .chips li { padding: 5px 10px; border: 1px solid var(--line); border-radius: 999px; }
