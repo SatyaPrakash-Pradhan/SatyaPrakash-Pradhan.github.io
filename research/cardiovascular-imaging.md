@@ -1,6 +1,6 @@
 ---
 layout: research
-title: Cardiovascular imaging and mechanics
+title: Cardiovascular Imaging and Mechanics
 topic: cardio
 permalink: /research/cardiovascular-imaging/
 # To add a figure, put the image in images/research/ and uncomment these two lines:

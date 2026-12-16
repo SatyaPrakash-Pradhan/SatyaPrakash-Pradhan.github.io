@@ -1,6 +1,6 @@
 ---
 layout: research
-title: Accretion–ablation mechanics
+title: Accretion–Ablation Mechanics
 topic: accretion
 permalink: /research/accretion-ablation/
 # To add a figure, put the image in images/research/ and uncomment these two lines:

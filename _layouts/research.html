@@ -4,9 +4,9 @@ layout: default
 <div class="stack" style="gap: 28px">
   <a class="back" href="{{ '/' | relative_url }}">← Back to home</a>
   <nav class="topic-tabs" aria-label="Research topics">
-    <a class="ttab" href="{{ '/research/cardiovascular-imaging/' | relative_url }}"{% if page.topic == 'cardio' %} aria-current="page"{% endif %}>Cardiovascular imaging and mechanics</a>
-    <a class="ttab" href="{{ '/research/accretion-ablation/' | relative_url }}"{% if page.topic == 'accretion' %} aria-current="page"{% endif %}>Accretion–ablation mechanics</a>
-    <a class="ttab" href="{{ '/research/multiphysics-instabilities/' | relative_url }}"{% if page.topic == 'multiphysics' %} aria-current="page"{% endif %}>Multiphysics instabilities in shells and membranes</a>
+    <a class="ttab" href="{{ '/research/cardiovascular-imaging/' | relative_url }}"{% if page.topic == 'cardio' %} aria-current="page"{% endif %}>Cardiovascular Imaging and Mechanics</a>
+    <a class="ttab" href="{{ '/research/accretion-ablation/' | relative_url }}"{% if page.topic == 'accretion' %} aria-current="page"{% endif %}>Accretion–Ablation Mechanics</a>
+    <a class="ttab" href="{{ '/research/multiphysics-instabilities/' | relative_url }}"{% if page.topic == 'multiphysics' %} aria-current="page"{% endif %}>Multiphysics Instabilities in Shells and Membranes</a>
   </nav>
 
   <div class="stack" style="gap: 14px; max-width: 760px">
@@ -23,7 +23,7 @@ layout: default
   {%- endif %}
 
   <div class="stack" style="gap: 14px">
-    <h2 class="section-title" style="font-size: 26px; margin-top: 12px">Related publications</h2>
+    <h2 class="section-title" style="font-size: 26px; margin-top: 12px">Related Publications</h2>
     <div class="ruled">
       {%- for p in site.data.publications %}
       {%- if p.topic == page.topic %}

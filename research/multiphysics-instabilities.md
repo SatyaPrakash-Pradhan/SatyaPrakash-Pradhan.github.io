@@ -1,6 +1,6 @@
 ---
 layout: research
-title: Multiphysics instabilities in shells and membranes
+title: Multiphysics Instabilities in Shells and Membranes
 topic: multiphysics
 permalink: /research/multiphysics-instabilities/
 # To add a figure, put the image in images/research/ and uncomment these two lines:
